@@ -6,7 +6,7 @@ torch==2.4.1
 scipy==1.13.1
 scikit-learn==1.5.1
 neural-pipeline-search==0.12.2
-black==24.8.0
+black==26.10.1
 pylint==3.2.7
 pytest==8.3.3
 tqdm==4.66.5
