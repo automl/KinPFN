@@ -30,7 +30,7 @@ The following commands assume that you have conda installed. If not, you can dow
 ```bash
 git clone https://github.com/automl/KinPFN.git
 cd KinPFN
-conda create --name kinpfn_iclr_env python=3.9
+conda create --name kinpfn_iclr_env python=3.10
 conda activate kinpfn_iclr_env
 pip install -r requirements.txt
 pip install -e .
